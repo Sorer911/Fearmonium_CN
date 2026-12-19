@@ -11,15 +11,15 @@
 
 ## 截图
 
-![游戏内对白](screenshots/01-game.png)
+![退出确认](screenshots/01-quit.png)
 
-![漫画分镜对白](screenshots/02-comic.png)
+![漫画分镜对白](screenshots/02-comic.jpg)
 
-![语言选择界面（列表最下方新增「简体中文」）](screenshots/04-language.png)
+![存档位](screenshots/03-slot.jpg)
 
-![存档位](screenshots/05-slot.png)
+![能力与物品界面](screenshots/04-inventory.jpg)
 
-![退出确认](screenshots/03-quit.png)
+![制作人员名单](screenshots/05-credits.jpg)
 
 ## 安装
 
