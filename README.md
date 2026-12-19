@@ -11,13 +11,13 @@
 
 ## 截图
 
-![退出确认](screenshots/01-quit.png)
+![语言选择（简体中文）](screenshots/01-language.png)
 
-![漫画分镜对白](screenshots/02-comic.jpg)
+![存档位](screenshots/02-slot.jpg)
 
-![存档位](screenshots/03-slot.jpg)
+![能力与物品界面](screenshots/03-inventory.jpg)
 
-![能力与物品界面](screenshots/04-inventory.jpg)
+![漫画分镜对白](screenshots/04-comic.jpg)
 
 ![制作人员名单](screenshots/05-credits.jpg)
 
